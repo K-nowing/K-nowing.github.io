@@ -21,7 +21,7 @@
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
-        <a href="/publications/">Full list</a>
+        <a href="/publications/">Full List</a>
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button>
       </div>
     </nav>
@@ -34,6 +34,7 @@
       <p class="profile-role">Joint M.S./Ph.D. Student</p>
       <p class="profile-affiliation"><a href="https://www.kaist.ac.kr/en/" target="_blank" rel="noopener">School of Computing, KAIST</a></p>
       <p class="profile-affiliation"><a href="https://mlv.kaist.ac.kr/" target="_blank" rel="noopener">Machine Learning and Vision Lab</a></p>
+      <a class="status-badge" href="mailto:injae.kim@kaist.ac.kr?subject=Research%20Internship"><span class="status-dot" aria-hidden="true"></span>Open to Research Internships</a>
       <dl class="profile-details">
         <div><dt>Advisor</dt><dd><a href="https://scholar.google.com/citations?hl=en&amp;user=LfBoJt8AAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Prof. Hyunwoo J. Kim</a></dd></div>
         <div><dt>Location</dt><dd>Daejeon, South Korea</dd></div>
@@ -52,39 +53,41 @@
         <h2>About Me</h2>
         <p>I am a student in the joint M.S./Ph.D. program in the School of Computing at KAIST, advised by <a href="https://scholar.google.com/citations?hl=en&amp;user=LfBoJt8AAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Prof. Hyunwoo J. Kim</a> in the <a href="https://mlv.kaist.ac.kr/" target="_blank" rel="noopener">Machine Learning and Vision (MLV) Lab</a>.</p>
         <p>I study how to reconstruct 3D scenes from images. My work spans neural radiance fields and feed-forward Gaussian splatting, from reconstructing scenes without camera poses to controlling how many Gaussians a model uses. I am also interested in 3D generation and world models.</p>
-        <p class="contact-note">For research collaborations or opportunities, please <a href="mailto:injae.kim@kaist.ac.kr">get in touch</a>.</p>
+        <div class="callout" role="note">
+          <p class="callout-title"><span class="status-dot" aria-hidden="true"></span>I am looking for research internships.</p>
+          <p>I am open to research internship opportunities in 3D reconstruction, 3D generation, and world models. If my work fits your team, please <a href="mailto:injae.kim@kaist.ac.kr?subject=Research%20Internship">email me</a> or see my <a href="/assets/pdf/CV_20261123.pdf" target="_blank" rel="noopener">CV</a>.</p>
+        </div>
       </section>
 
       <section id="news" class="content-section">
         <h2>News</h2>
         <ul class="news-list">
-          <li><time>2026</time><span>Our <a href="https://mlvlab.github.io/F4Splat/">F<sup>4</sup>Splat</a> paper appeared at ECCV.</span></li>
+          <li><time>Dec 2026</time><span>Two papers, <a href="https://mlvlab.github.io/RLSplat/">RLSplat</a> and JEPACast, were accepted to ICLR 2027.</span></li>
+          <li><time>2026</time><span>Our <a href="https://mlvlab.github.io/F4Splat/">F<sup>4</sup>Splat</a> paper appeared at ECCV 2026.</span></li>
           <li><time>Spring 2026</time><span>I was a teaching assistant for Introduction to Artificial Intelligence at KAIST.</span></li>
           <li><time>Sep 2025</time><span>I transferred to KAIST to continue my graduate studies in the School of Computing.</span></li>
         </ul>
       </section>
 
       <section id="publications" class="content-section">
-        <div class="section-heading"><h2>Selected Publications</h2><a class="section-link" href="/publications/">All publications <span aria-hidden="true">↗</span></a></div>
+        <div class="section-heading"><h2>Selected Publications</h2><a class="section-link" href="/publications/">All Publications <span aria-hidden="true">↗</span></a></div>
         <p class="section-note">(*) denotes equal contribution.</p>
         <ol class="publication-list">
           <li class="publication-item">
+            <div class="publication-figure"><img src="/assets/img/publication_preview/rlsplat.png" alt="RLSplat quality and resource comparison" loading="lazy"><span class="venue-tag">ICLR 2027</span></div>
+            <div class="publication-copy"><h3>RLSplat: Resource-Linear Budget Control for Feed-Forward 3D Gaussian Splatting</h3><p class="authors"><strong>Injae Kim</strong>, Minseok Joo, Jihwan Park, Sehyung Kim, Minseong Bae, and Hyunwoo J. Kim</p><p class="venue">International Conference on Learning Representations (ICLR), 2027</p><div class="paper-links"><a href="https://arxiv.org/abs/2610.27712" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/RLSplat" target="_blank" rel="noopener">Code</a><a href="https://mlvlab.github.io/RLSplat/" target="_blank" rel="noopener">Project</a></div></div>
+          </li>
+          <li class="publication-item text-publication"><div class="publication-copy"><span class="venue-tag">ICLR 2027</span><h3>JEPACast: Precipitation Nowcasting in a Decodable and Predictable Latent Space</h3><p class="authors">Minseong Bae, Minseo Yoon, Taehoon Lee, Minseok Joo, Jinyoung Park, <strong>Injae Kim</strong>, Yoo-Geun Ham, and Hyunwoo J. Kim</p><p class="venue">International Conference on Learning Representations (ICLR), 2027</p></div></li>
+          <li class="publication-item">
             <div class="publication-figure"><img src="/assets/img/publication_preview/f4splat.png" alt="F to the fourth Splat teaser" loading="lazy"><span class="venue-tag">ECCV 2026</span></div>
             <div class="publication-copy"><h3>F<sup>4</sup>Splat: Feed-Forward Predictive Densification for Feed-Forward 3D Gaussian Splatting</h3><p class="authors"><strong>Injae Kim</strong>, Chaehyeon Kim, Minseong Bae, Minseok Joo, and Hyunwoo J. Kim</p><p class="venue">European Conference on Computer Vision (ECCV), 2026</p><div class="paper-links"><a href="https://arxiv.org/pdf/2603.21304" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/F4Splat" target="_blank" rel="noopener">Code</a><a href="https://mlvlab.github.io/F4Splat/" target="_blank" rel="noopener">Project</a></div></div>
-          </li>
-          <li class="publication-item">
-            <div class="publication-figure"><img src="/assets/img/publication_preview/rlsplat.png" alt="RLSplat quality and resource comparison" loading="lazy"><span class="venue-tag">arXiv 2026</span></div>
-            <div class="publication-copy"><h3>RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting</h3><p class="authors"><strong>Injae Kim</strong>, Minseok Joo, Jihwan Park, Sehyung Kim, Minseong Bae, and Hyunwoo J. Kim</p><p class="venue">arXiv preprint, 2026</p><div class="paper-links"><a href="https://arxiv.org/abs/2610.27712" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/RLSplat" target="_blank" rel="noopener">Code</a><a href="https://mlvlab.github.io/RLSplat/" target="_blank" rel="noopener">Project</a></div></div>
           </li>
           <li class="publication-item">
             <div class="publication-figure"><img src="/assets/img/publication_preview/upnerf.png" alt="UP-NeRF teaser" loading="lazy"><span class="venue-tag">NeurIPS 2023</span></div>
             <div class="publication-copy"><h3>UP-NeRF: Unconstrained Pose-Prior-Free Neural Radiance Fields</h3><p class="authors"><strong>Injae Kim</strong>*, Minhyuk Choi*, and Hyunwoo J. Kim</p><p class="venue">Advances in Neural Information Processing Systems (NeurIPS), 2023</p><div class="paper-links"><a href="https://arxiv.org/pdf/2311.03784" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/UP-NeRF" target="_blank" rel="noopener">Code</a><a href="https://mlvlab.github.io/UP-NeRF/" target="_blank" rel="noopener">Project</a></div></div>
           </li>
           <li class="publication-item text-publication">
-            <div class="publication-copy"><span class="venue-tag">MICCAI Workshop 2023</span><h3>Concept Bottleneck with Visual Concept Filtering for Explainable Medical Image Classification</h3><p class="authors"><strong>Injae Kim</strong>*, Jongha Kim*, Joonmyung Choi, and Hyunwoo J. Kim</p><p class="venue">MICCAI Workshop, Oral Presentation, 2023</p><div class="paper-links"><a href="https://arxiv.org/pdf/2308.11920" target="_blank" rel="noopener">Paper</a></div></div>
-          </li>
-          <li class="publication-item text-publication">
-            <div class="publication-copy"><span class="venue-tag">NeurIPS 2022</span><h3>SageMix: Saliency-Guided Mixup for Point Clouds</h3><p class="authors">Sanghyeok Lee*, Minkyu Jeon*, <strong>Injae Kim</strong>, Yunyang Xiong, and Hyunwoo J. Kim</p><p class="venue">Advances in Neural Information Processing Systems (NeurIPS), 2022</p><div class="paper-links"><a href="https://arxiv.org/pdf/2210.06944" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/SageMix" target="_blank" rel="noopener">Code</a></div></div>
+            <div class="publication-copy"><span class="venue-tag">MICCAI Workshop 2023 · Oral</span><h3>Concept Bottleneck with Visual Concept Filtering for Explainable Medical Image Classification</h3><p class="authors"><strong>Injae Kim</strong>*, Jongha Kim*, Joonmyung Choi, and Hyunwoo J. Kim</p><p class="venue">MICCAI Workshop, 2023 (Oral Presentation)</p><div class="paper-links"><a href="https://arxiv.org/pdf/2308.11920" target="_blank" rel="noopener">Paper</a></div></div>
           </li>
         </ol>
       </section>
@@ -103,7 +106,7 @@
         <div class="section-heading"><h2>Education</h2></div>
         <div class="timeline-list">
           <article class="timeline-item"><div class="timeline-date">Sep 2025 – Present</div><div><h3>KAIST</h3><p class="timeline-role">Joint M.S./Ph.D. Student, School of Computing</p><p>Advised by Prof. Hyunwoo J. Kim at MLV Lab.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">Sep 2022 – Aug 2025</div><div><h3>Korea University · transferred to KAIST</h3><p class="timeline-role">M.S.-Ph.D. Integrated Program in Computer Science and Engineering</p><p>Advised by Prof. Hyunwoo J. Kim at MLV Lab. GPA: 4.2/4.5 (93.6/100).</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">Sep 2022 – Aug 2025</div><div><h3>Korea University <span class="h3-note">(Transferred to KAIST)</span></h3><p class="timeline-role">M.S.-Ph.D. Integrated Program in Computer Science and Engineering</p><p>Advised by Prof. Hyunwoo J. Kim at MLV Lab. GPA: 4.2/4.5 (93.6/100).</p></div></article>
           <article class="timeline-item"><div class="timeline-date">Mar 2016 – Aug 2022</div><div><h3>Korea University</h3><p class="timeline-role">B.S., Biomedical Engineering and Artificial Intelligence (Double Major)</p><p>GPA: 4.0/4.5 (88.7/100).</p></div></article>
         </div>
       </section>
