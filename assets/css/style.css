@@ -1,23 +1,27 @@
+/* Palette: Flexoki by Steph Ango (stephango.com/flexoki) */
 :root {
-  --ink: #202e32;
-  --muted: #526569;
-  --paper: #fdfdfb;
-  --line: #d6dfdb;
-  --link: #146663;
-  --wash: #edf3ef;
-  --accent: #c2410c;
-  --accent-wash: #fff4ec;
+  color-scheme: light;
+  --ink: #100F0F;
+  --muted: #6F6E69;
+  --paper: #FFFCF0;
+  --line: #E6E4D9;
+  --link: #24837B;
+  --wash: #F2F0E5;
+  --accent: #BC5215;
+  --accent-wash: color-mix(in srgb, #BC5215 8%, #FFFCF0);
+  --figure-bg: #FFFFFF;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --ink: #edf3ef;
-  --muted: #b4c5c0;
-  --paper: #172020;
-  --line: #394947;
-  --link: #90d8ca;
-  --wash: #233330;
-  --accent: #fdba74;
-  --accent-wash: #2e2620;
+  --ink: #CECDC3;
+  --muted: #878580;
+  --paper: #100F0F;
+  --line: #282726;
+  --link: #3AA99F;
+  --wash: #1C1B1A;
+  --accent: #DA702C;
+  --accent-wash: color-mix(in srgb, #DA702C 10%, #100F0F);
+  --figure-bg: #F2F0E5;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 Inter, system-ui, sans-serif; }
@@ -37,7 +41,7 @@ a:hover { text-decoration: underline; }
 .author-profile { position: sticky; top: 1.5rem; }
 .profile-photo { width: 155px; height: 155px; border-radius: 50%; object-fit: cover; object-position: center 58%; }
 h1, h2, h3, p, dl, ul, ol { margin: 0; }
-h1 { margin-top: .8rem; font-size: 2rem; }
+h1 { margin-top: .8rem; font-size: 2rem; font-weight: 500; }
 .profile-role, .profile-details, .authors, .venue, .section-note, time { color: var(--muted); }
 .profile-affiliation, .profile-details, .profile-role { font-size: .9rem; }
 .profile-details { margin-block: 1rem; }
@@ -77,7 +81,7 @@ sup { line-height: 0; }
 .callout-title { display: flex; align-items: center; gap: .55rem; font-weight: 600; color: var(--accent); margin-bottom: .25rem; }
 .callout a { color: var(--accent); font-weight: 600; }
 /* Publications */
-.publication-figure img { border-radius: .35rem; border: 1px solid var(--line); background: #fff; transition: transform .2s ease; }
+.publication-figure img { border-radius: .35rem; border: 1px solid var(--line); background: var(--figure-bg); transition: transform .2s ease; }
 .publication-item:hover .publication-figure img { transform: translateY(-2px); }
 .venue-tag { font-weight: 600; letter-spacing: .01em; }
 .paper-links a { padding: .1rem .6rem; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,6 +9,7 @@
   <meta name="keywords" content="Injae Kim, KAIST, MLV Lab, 3D computer vision, 3D reconstruction, world models, neural rendering">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <script>if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "";</script>
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;text y=%22.9em%22 font-size=%2290%22&gt;IK&lt;/text&gt;&lt;/svg&gt;">
 </head>
@@ -71,7 +72,7 @@
         <p class="section-note">(*) denotes equal contribution.</p>
         <ol class="publication-list">
           <li class="publication-item">
-            <div class="publication-figure"><img src="/assets/img/publication_preview/rlsplat.png" alt="RLSplat quality and resource comparison" loading="lazy"><span class="venue-tag">ICLR 2027</span></div>
+            <div class="publication-figure"><img src="/assets/img/publication_preview/rlsplat.png" alt="RLSplat method overview" loading="lazy"><span class="venue-tag">ICLR 2027</span></div>
             <div class="publication-copy"><h3>RLSplat: Resource-Linear Budget Control for Feed-Forward 3D Gaussian Splatting</h3><p class="authors"><strong>Injae Kim</strong>, Minseok Joo, Jihwan Park, Sehyung Kim, Minseong Bae, and Hyunwoo J. Kim</p><p class="venue">International Conference on Learning Representations (ICLR), 2027</p><div class="paper-links"><a href="https://arxiv.org/abs/2610.27712" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/RLSplat" target="_blank" rel="noopener">Code</a><a href="https://mlvlab.github.io/RLSplat/" target="_blank" rel="noopener">Project</a></div></div>
           </li>
           <li class="publication-item">
@@ -93,8 +94,6 @@
   </div>
   <script>
     const themeToggle = document.getElementById("theme-toggle");
-    const savedTheme = localStorage.getItem("theme");
-    if (savedTheme === "dark") document.documentElement.dataset.theme = "dark";
     themeToggle.addEventListener("click", () => {
       const dark = document.documentElement.dataset.theme !== "dark";
       document.documentElement.dataset.theme = dark ? "dark" : "";

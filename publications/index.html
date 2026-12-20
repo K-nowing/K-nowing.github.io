@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,6 +8,7 @@
   <meta name="description" content="Publications and preprints by Injae Kim.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <script>if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "";</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
@@ -51,7 +52,7 @@
       <section class="content-section publication-section">
         <div class="section-heading"><h2>Conference Papers</h2></div>
         <ol class="publication-list">
-          <li class="publication-item"><div class="publication-figure"><img src="/assets/img/publication_preview/rlsplat.png" alt="RLSplat quality and resource comparison" loading="lazy"><span class="venue-tag">ICLR 2027</span></div><div class="publication-copy"><h3>RLSplat: Resource-Linear Budget Control for Feed-Forward 3D Gaussian Splatting</h3><p class="authors"><strong>Injae Kim</strong>, Minseok Joo, Jihwan Park, Sehyung Kim, Minseong Bae, and Hyunwoo J. Kim</p><p class="venue">International Conference on Learning Representations (ICLR), 2027</p><div class="paper-links"><a href="https://arxiv.org/abs/2610.27712" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/RLSplat" target="_blank" rel="noopener">Code</a><a href="https://mlvlab.github.io/RLSplat/" target="_blank" rel="noopener">Project</a></div></div></li>
+          <li class="publication-item"><div class="publication-figure"><img src="/assets/img/publication_preview/rlsplat.png" alt="RLSplat method overview" loading="lazy"><span class="venue-tag">ICLR 2027</span></div><div class="publication-copy"><h3>RLSplat: Resource-Linear Budget Control for Feed-Forward 3D Gaussian Splatting</h3><p class="authors"><strong>Injae Kim</strong>, Minseok Joo, Jihwan Park, Sehyung Kim, Minseong Bae, and Hyunwoo J. Kim</p><p class="venue">International Conference on Learning Representations (ICLR), 2027</p><div class="paper-links"><a href="https://arxiv.org/abs/2610.27712" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/RLSplat" target="_blank" rel="noopener">Code</a><a href="https://mlvlab.github.io/RLSplat/" target="_blank" rel="noopener">Project</a></div></div></li>
           <li class="publication-item text-publication"><div class="publication-copy"><span class="venue-tag">ICLR 2027</span><h3>JEPACast: Precipitation Nowcasting in a Decodable and Predictable Latent Space</h3><p class="authors">Minseong Bae, Minseo Yoon, Taehoon Lee, Minseok Joo, Jinyoung Park, <strong>Injae Kim</strong>, Yoo-Geun Ham, and Hyunwoo J. Kim</p><p class="venue">International Conference on Learning Representations (ICLR), 2027</p></div></li>
           <li class="publication-item"><div class="publication-figure"><img src="/assets/img/publication_preview/f4splat.png" alt="F to the fourth Splat teaser" loading="lazy"><span class="venue-tag">ECCV 2026</span></div><div class="publication-copy"><h3>F<sup>4</sup>Splat: Feed-Forward Predictive Densification for Feed-Forward 3D Gaussian Splatting</h3><p class="authors"><strong>Injae Kim</strong>, Chaehyeon Kim, Minseong Bae, Minseok Joo, and Hyunwoo J. Kim</p><p class="venue">European Conference on Computer Vision (ECCV), 2026</p><div class="paper-links"><a href="https://arxiv.org/pdf/2603.21304" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/F4Splat" target="_blank" rel="noopener">Code</a><a href="https://mlvlab.github.io/F4Splat/" target="_blank" rel="noopener">Project</a></div></div></li>
           <li class="publication-item"><div class="publication-figure"><img src="/assets/img/publication_preview/upnerf.png" alt="UP-NeRF teaser" loading="lazy"><span class="venue-tag">NeurIPS 2023</span></div><div class="publication-copy"><h3>UP-NeRF: Unconstrained Pose-Prior-Free Neural Radiance Fields</h3><p class="authors"><strong>Injae Kim</strong>*, Minhyuk Choi*, and Hyunwoo J. Kim</p><p class="venue">Advances in Neural Information Processing Systems (NeurIPS), 2023</p><div class="paper-links"><a href="https://arxiv.org/pdf/2311.03784" target="_blank" rel="noopener">Paper</a><a href="https://github.com/mlvlab/UP-NeRF" target="_blank" rel="noopener">Code</a><a href="https://mlvlab.github.io/UP-NeRF/" target="_blank" rel="noopener">Project</a></div></div></li>
@@ -72,8 +73,6 @@
   </div>
   <script>
     const themeToggle = document.getElementById("theme-toggle");
-    const savedTheme = localStorage.getItem("theme");
-    if (savedTheme === "dark") document.documentElement.dataset.theme = "dark";
     themeToggle.addEventListener("click", () => {
       const dark = document.documentElement.dataset.theme !== "dark";
       document.documentElement.dataset.theme = dark ? "dark" : "";
