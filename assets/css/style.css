@@ -97,3 +97,7 @@ sup { line-height: 0; }
   .publication-figure img { max-width: 165px; }
   .news-list li { grid-template-columns: 1fr; }
 }
+
+/* Video thumbnails */
+.publication-figure video { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; margin-bottom: .4rem; border-radius: .35rem; border: 1px solid var(--line); }
+@media(max-width:760px) { .publication-figure video { max-width: 220px; } }
